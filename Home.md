@@ -11,6 +11,7 @@
 *   [[Advanced Search]] - Master the powerful search syntax.
 *   [[Visual Keyboard Map]] - Visualize your keybinds interactively.
 *   [[Troubleshooting]] - Common issues and fixes.
+*   [[Support]] - How to support the project development.
 
 ## Project Goal
 To provide Hyprland users with a robust tool for visualizing, organizing, and resolving conflicts in their keybinds without manually parsing complex config files.
