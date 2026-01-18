@@ -1,5 +1,3 @@
-# Installation
-
 hyprKCS supports multiple installation methods. Choose the one that fits your system best.
 
 ## Arch Linux (AUR)
