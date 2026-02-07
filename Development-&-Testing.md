@@ -31,4 +31,3 @@ To maintain code health, the following commands are integrated into the developm
 5.  **Submit PR**: Ensure your pull request includes a description of *why* the change is needed and how it was tested.
 
 ---
-[**< CLI & Terminal Integration**](CLI-Integration.md) | [**Home**](Home.md)
