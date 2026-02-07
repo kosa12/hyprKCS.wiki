@@ -6,10 +6,6 @@
 - **[⚙️ Parsing Engine](The-Parsing-Engine-&-Configuration-Tree)**
 - **[🎨 UI Architecture](UI-Architecture-&-Interactive-Components)**
 - **[🚀 Advanced Features](Advanced-Features-&-HUD)**
-    - [Wallpaper HUD](Advanced-Features-&-HUD#hyprkcs-hud-the-wallpaper-overlay)
-    - [Macro Builder](Advanced-Features-&-HUD#macro-builder-visual-scripting)
-    - [Submap Management](Advanced-Features-&-HUD#submap-mode-management)
-    - [Variables & Refactoring](Advanced-Features-&-HUD#variable-management--refactoring)
 - **[💻 CLI Integration](CLI-&-Terminal-Integration)**
 - **[🛠️ Development & Testing](Development-&-Testing)**
 
