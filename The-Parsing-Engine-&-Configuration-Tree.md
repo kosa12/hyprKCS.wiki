@@ -31,4 +31,3 @@ Beyond keybinds, the engine specifically targets the `input { ... }` block:
 *   **Migration Logic**: Handles the transition to Hyprland v0.51+ by migrating legacy `gestures { ... }` blocks to the new top-level `gesture = ...` syntax automatically.
 
 ---
-[**< Home**](Home.md) | [**Next: UI Architecture & Interactive Components >**](UI-Architecture.md)
