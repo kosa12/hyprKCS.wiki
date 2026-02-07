@@ -3,22 +3,22 @@
 ---
 
 - **[🏠 Home](Home)**
-- **[⚙️ Parsing Engine](Parser-Engine)**
-- **[🎨 UI Architecture](UI-Architecture)**
-- **[🚀 Advanced Features](Advanced-Features)**
-    - [Wallpaper HUD](Advanced-Features#hyprkcs-hud-the-wallpaper-overlay)
-    - [Macro Builder](Advanced-Features#macro-builder-visual-scripting)
-    - [Submap Management](Advanced-Features#submap-mode-management)
-    - [Variables & Refactoring](Advanced-Features#variable-management--refactoring)
-- **[💻 CLI Integration](CLI-Integration)**
-- **[🛠️ Development & Testing](Development-Testing)**
+- **[⚙️ Parsing Engine](The-Parsing-Engine-&-Configuration-Tree)**
+- **[🎨 UI Architecture](UI-Architecture-&-Interactive-Components)**
+- **[🚀 Advanced Features](Advanced-Features-&-HUD)**
+    - [Wallpaper HUD](Advanced-Features-&-HUD#hyprkcs-hud-the-wallpaper-overlay)
+    - [Macro Builder](Advanced-Features-&-HUD#macro-builder-visual-scripting)
+    - [Submap Management](Advanced-Features-&-HUD#submap-mode-management)
+    - [Variables & Refactoring](Advanced-Features-&-HUD#variable-management--refactoring)
+- **[💻 CLI Integration](CLI-&-Terminal-Integration)**
+- **[🛠️ Development & Testing](Development-&-Testing)**
 
 #### Technical Deep-Dives
-- **[🏥 Troubleshooting & Compatibility](Troubleshooting-Compatibility)**
-- **[📝 Configuration & Env Specs](Configuration-Spec)**
-- **[⌨️ Visual Keyboard & Layouts](Visual-Keyboard)**
-- **[💾 Backup & Restore Logic](Backup-Restore)**
-- **[🖌️ Theme Engine & CSS](Theme-Engine)**
+- **[🏥 Troubleshooting & Compatibility](Troubleshooting-&-Compatibility)**
+- **[📝 Configuration & Env Specs](Configuration-&-Env-Specs)**
+- **[⌨️ Visual Keyboard & Layouts](Visual-Keyboard-&-Layouts)**
+- **[💾 Backup & Restore Logic](Backup-&-Restore-Logic)**
+- **[🖌️ Theme Engine & CSS](Theme-Engine-&-CSS)**
 
 ---
 
