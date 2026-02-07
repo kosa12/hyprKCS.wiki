@@ -25,10 +25,7 @@
 #### User Guide & Community
 - **[📥 Installation Guide](Installation)**
 - **[❓ Frequently Asked Questions](FAQ)**
-- **[🤝 Contributing](Contributing)**
-- **[📜 Code of Conduct](Code-of-Conduct)**
-- **[⚖️ License](License)**
-
+- **[🆘 Support](Support)**
 ---
 
 #### References
