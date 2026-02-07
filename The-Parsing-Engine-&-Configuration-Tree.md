@@ -32,5 +32,3 @@ Beyond keybinds, the engine specifically targets the `input { ... }` block:
 
 ---
 [**< Home**](Home.md) | [**Next: UI Architecture & Interactive Components >**](UI-Architecture.md)
-
-*hyprKCS is licensed under the [GPL-3.0 License](https://github.com/kosa12/hyprKCS/blob/master/LICENSE).*
