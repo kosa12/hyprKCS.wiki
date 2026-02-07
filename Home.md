@@ -28,5 +28,3 @@ hyprKCS operates in three primary layers:
 - **Libadwaita**: [Libadwaita Documentation](https://gnome.pages.gitlab.gnome.org/libadwaita/doc/)
 - **Rust Language**: [The Rust Programming Language](https://www.rust-lang.org/)
 - **Layer Shell**: [gtk4-layer-shell Repository](https://github.com/wmww/gtk4-layer-shell)
-
-[**Next: The Parsing Engine & Configuration Tree >**](Parser-Engine.md)
