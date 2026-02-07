@@ -43,4 +43,3 @@ The Macro Builder allows users to create complex, multi-action keybinds without 
     *   IPC socket availability.
 
 ---
-[**< UI Architecture**](UI-Architecture.md) | [**Next: CLI & Terminal Integration >**](CLI-Integration.md)
