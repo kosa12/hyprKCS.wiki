@@ -32,4 +32,3 @@ UI state is synchronized with the filesystem and internal logic:
 *   **Omarchy Integration**: A specialized theme engine that parses `colors.toml` files (from Omarchy Linux or manual Hyprland setups) and injects those hex codes directly into the GTK CSS variables, allowing the UI to perfectly match the user's wallpaper-generated color scheme.
 
 ---
-[**< The Parsing Engine**](Parser-Engine.md) | [**Next: Advanced Features & HUD >**](Advanced-Features.md)
