@@ -32,4 +32,3 @@ The `--doctor` command is a comprehensive diagnostic tool designed to troublesho
 *   **Dynamic HUD Control**: Use shell scripts to toggle the HUD by managing the process via its PID file (stored in `/tmp/hyprkcs-hud.pid`).
 
 ---
-[**< Advanced Features**](Advanced-Features.md) | [**Next: Development & Testing >**](Development-Testing.md)
