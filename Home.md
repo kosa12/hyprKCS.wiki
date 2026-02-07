@@ -1,5 +1,3 @@
-# Home
-
 ## Overview
 **hyprKCS** (Hyprland Keybind Configuration System) is a high-performance, safety-oriented graphical manager for Hyprland keybindings. Unlike simple text-based viewers, hyprKCS implements a sophisticated AST-like parsing engine to handle complex configuration trees, variables, and sourced files, providing a robust interface for both viewing and modifying the desktop environment's behavior.
 
