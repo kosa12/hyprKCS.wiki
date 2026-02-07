@@ -1,17 +1,32 @@
-# Welcome to the hyprKCS Wiki
+# Home
 
-**hyprKCS** is a fast, lightweight, and graphical keybind manager for Hyprland, built with Rust and GTK4. It provides an intuitive interface to manage your Hyprland configuration safely and efficiently.
+## Overview
+**hyprKCS** (Hyprland Keybind Configuration System) is a high-performance, safety-oriented graphical manager for Hyprland keybindings. Unlike simple text-based viewers, hyprKCS implements a sophisticated AST-like parsing engine to handle complex configuration trees, variables, and sourced files, providing a robust interface for both viewing and modifying the desktop environment's behavior.
 
-## Quick Links
+Built with **Rust** and **GTK4/Libadwaita**, it adheres to modern Linux desktop standards while leveraging the performance and memory safety of the Rust ecosystem.
 
-*   [[Installation]] - How to install hyprKCS on Arch, Nix, or from source.
-*   [[Features]] - Overview of main features like Fuzzy Search, Conflict Detection, and Visual Keyboard.
-*   [[Configuration]] - Customize the look and feel of the application.
-*   [[Usage Guide]] - Learn how to use the GUI, Keyboard Shortcuts, and CLI.
-*   [[Advanced Search]] - Master the powerful search syntax.
-*   [[Visual Keyboard Map]] - Visualize your keybinds interactively.
-*   [[Troubleshooting]] - Common issues and fixes.
-*   [[Support]] - How to support the project development.
+## Core Philosophy
+1.  **Non-Destructive Management**: Every modification is preceded by automated backup logic. The system preserves user comments, indentation, and file structures where possible, or provides clear diffs when structural changes are necessary.
+2.  **Context Awareness**: The application understands Hyprland's internal logic, including variable resolution, submap scoping, and dispatcher validation.
+3.  **Performance at Scale**: Optimized for configurations with hundreds of keybinds across dozens of sourced files. Searching and filtering are handled via fuzzy-matching algorithms in memory.
+4.  **Accessibility & UX**: Utilizes the `gtk4-layer-shell` to run as an overlay, ensuring it is always available via a hotkey without cluttering the window stack.
 
-## Project Goal
-To provide Hyprland users with a robust tool for visualizing, organizing, and resolving conflicts in their keybinds without manually parsing complex config files.
+## Technical Stack
+*   **Language**: Rust (Edition 2021)
+*   **UI Framework**: GTK4 & Libadwaita (utilizing modern widgets like `AdwViewStack`, `AdwEntryRow`, and custom drawing for the Visual Keyboard).
+*   **Compositor Integration**: `gtk4-layer-shell` for overlay positioning and `hyprctl` for real-time interaction (macros/diagnostics).
+*   **Config Handling**: Custom recursive parser with `glob` support for `source` directives.
+*   **State Management**: In-memory representation of the configuration tree, synchronized with the filesystem via `notify` for live-reloading.
+
+## System Architecture (High Level)
+hyprKCS operates in three primary layers:
+1.  **The Parser Core**: Recursively walks the `hyprland.conf` tree, resolving variables and identifying `bind`, `bindd`, `binde`, etc., into a unified `Keybind` object model.
+2.  **The UI Engine**: A reactive interface built on Libadwaita that maps the internal object model to searchable, filterable lists and interactive components (like the Macro Builder).
+3.  **The CLI Utility**: A lightweight entry point that shares the parser logic to provide terminal-based searching and diagnostic tools (`--doctor`).
+
+## References & Documentation
+- **Hyprland Documentation**: [Wiki - Keybinds](https://wiki.hyprland.org/Configuring/Binds/) & [Configuring Hyprland](https://wiki.hyprland.org/Configuring/Configuring-Hyprland/)
+- **GTK4 Development**: [GTK4 API Reference](https://docs.gtk.org/gtk4/)
+- **Libadwaita**: [Libadwaita Documentation](https://gnome.pages.gitlab.gnome.org/libadwaita/doc/)
+- **Rust Language**: [The Rust Programming Language](https://www.rust-lang.org/)
+- **Layer Shell**: [gtk4-layer-shell Repository](https://github.com/wmww/gtk4-layer-shell)
