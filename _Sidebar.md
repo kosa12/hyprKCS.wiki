@@ -13,6 +13,22 @@
 - **[💻 CLI Integration](CLI-Integration)**
 - **[🛠️ Development & Testing](Development-Testing)**
 
+#### Technical Deep-Dives
+- **[🏥 Troubleshooting & Compatibility](Troubleshooting-Compatibility)**
+- **[📝 Configuration & Env Specs](Configuration-Spec)**
+- **[⌨️ Visual Keyboard & Layouts](Visual-Keyboard)**
+- **[💾 Backup & Restore Logic](Backup-Restore)**
+- **[🖌️ Theme Engine & CSS](Theme-Engine)**
+
+---
+
+#### User Guide & Community
+- **[📥 Installation Guide](Installation)**
+- **[❓ Frequently Asked Questions](FAQ)**
+- **[🤝 Contributing](Contributing)**
+- **[📜 Code of Conduct](Code-of-Conduct)**
+- **[⚖️ License](License)**
+
 ---
 
 #### References
