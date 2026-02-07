@@ -28,4 +28,3 @@ Like many GTK4/Wayland applications, NVIDIA users might experience flickering or
 *   **Recommendation**: Use the latest proprietary drivers and ensure `WLR_NO_HARDWARE_CURSORS=1` is set if you experience cursor invisibility when the overlay is active.
 
 ---
-[**< Development & Testing**](Development-Testing.md) | [**Next: Configuration & Env Specs >**](Configuration-Spec.md)
