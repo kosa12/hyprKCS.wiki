@@ -20,7 +20,6 @@ Have an idea for a new feature? We'd love to hear it!
 ## Community & Discussions
 For general questions, configuration sharing, or show-and-tell:
 *   **GitHub Discussions**: Join the conversation at the [Discussions Tab](https://github.com/kosa12/hyprKCS/discussions).
-*   **Omarchy Community**: If you are using `hyprKCS` as part of the Omarchy Linux ecosystem, check the [Omarchy Repository](https://github.com/kosa12/omarchy) for related documentation.
 
 ## Support the Project
 If you find `hyprKCS` useful and want to support its continued development, consider:
